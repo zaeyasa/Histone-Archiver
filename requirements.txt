@@ -1,0 +1,26 @@
+# Core dependencies
+numpy>=1.21.0
+click>=8.0.0
+
+# GPU acceleration (CUDA 11.x/12.x)
+cupy-cuda12x>=12.0.0
+numba>=0.57.0
+
+# Progress bars
+tqdm>=4.64.0
+
+# GUI (Tkinter is built-in, but we need these for advanced features)
+# tkinter is included with Python
+
+# Testing
+pytest>=7.0.0
+pytest-benchmark>=4.0.0
+
+# Development
+black>=23.0.0
+pylint>=2.17.0
+mypy>=1.0.0
+
+# Build tools
+setuptools>=65.0.0
+wheel>=0.40.0
